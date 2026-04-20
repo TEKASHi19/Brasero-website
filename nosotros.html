@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nosotros · Brasero Steakhouse</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/nosotros.css">
+</head>
+<body>
+  <div class="grain"></div>
+  <nav class="nav" id="nav">
+    <a href="index.html" class="nav__logo"><span class="nav__logo-icon">🔥</span><span class="nav__logo-text">BRASERO</span></a>
+    <button class="nav__burger" id="navBurger"><span></span><span></span><span></span></button>
+    <ul class="nav__links" id="navLinks">
+      <li><a href="index.html" class="nav__link">Inicio</a></li>
+      <li><a href="menu.html" class="nav__link">Menú</a></li>
+      <li><a href="galeria.html" class="nav__link">Galería</a></li>
+      <li><a href="nosotros.html" class="nav__link active">Nosotros</a></li>
+      <li><a href="contacto.html" class="nav__link">Contacto</a></li>
+      <li><a href="reservaciones.html" class="nav__link nav__link--cta">Reservar Mesa</a></li>
+    </ul>
+  </nav>
+
+  <section class="page-hero">
+    <div class="page-hero__bg">
+      <img src="https://images.unsplash.com/photo-1466978913421-dad2ebd01d17?w=1600&q=80" alt="Nosotros" />
+      <div class="page-hero__overlay"></div>
+    </div>
+    <div class="page-hero__content">
+      <span class="label reveal-up">Nuestra historia</span>
+      <h1 class="reveal-up" style="animation-delay:.1s">Sobre <em>Brasero</em></h1>
+    </div>
+  </section>
+
+  <!-- Historia -->
+  <section class="historia">
+    <div class="historia__inner">
+      <div class="historia__img reveal-up">
+        <img src="https://images.unsplash.com/photo-1428515613728-6b4607e44363?w=700&q=80" alt="Parrilla" />
+      </div>
+      <div class="historia__text reveal-up" style="animation-delay:.2s">
+        <span class="label">Desde 2018</span>
+        <h2>El fuego como <em>filosofía</em></h2>
+        <p>Brasero nació de una obsesión: encontrar el corte perfecto y prepararlo de la única manera correcta — sobre brasas de mezquite, con paciencia y con respeto.</p>
+        <p>Lo que empezó como una pequeña parrilla familiar en San Luis Potosí se convirtió en la referencia de los steakhouses en la región. No por casualidad, sino por convicción.</p>
+        <p>Cada corte en Brasero es seleccionado a mano. Cada brasa es encendida con cuidado. Cada plato sale con la misma intención con la que empezamos: darte la mejor experiencia de tu noche.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Números -->
+  <section class="numbers">
+    <div class="numbers__grid">
+      <div class="number-item reveal-up">
+        <span class="number-item__val" data-target="7">0</span>
+        <span class="number-item__label">Años de experiencia</span>
+      </div>
+      <div class="number-item reveal-up" style="animation-delay:.1s">
+        <span class="number-item__val" data-target="12">0</span>
+        <span class="number-item__label">Cortes en carta</span>
+      </div>
+      <div class="number-item reveal-up" style="animation-delay:.2s">
+        <span class="number-item__val" data-target="80">0</span>
+        <span class="number-item__label">Etiquetas en cava</span>
+      </div>
+      <div class="number-item reveal-up" style="animation-delay:.3s">
+        <span class="number-item__val" data-target="4800">0</span>
+        <span class="number-item__label">Clientes satisfechos</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Chef -->
+  <section class="chef">
+    <div class="chef__inner">
+      <div class="chef__img reveal-up">
+        <img src="https://images.unsplash.com/photo-1574966740429-6158cb530208?q=80&w=387&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Chef Rodrigo" />
+      </div>
+      <div class="chef__text reveal-up" style="animation-delay:.2s">
+        <span class="label">El chef</span>
+        <h2>Rodrigo <em>Salinas</em></h2>
+        <p>Con formación en Buenos Aires y experiencia en los mejores asadores de México, Rodrigo llegó a San Luis Potosí con una misión: demostrar que la parrilla mexicana puede estar al nivel de cualquier steakhouse del mundo.</p>
+        <p>Su filosofía es simple: ingredientes excepcionales, técnica precisa, y el respeto absoluto por el fuego.</p>
+        <blockquote>"La parrilla no perdona. Hay que escucharla."</blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- Valores -->
+  <section class="valores">
+    <div class="valores__header reveal-up">
+      <span class="label">Lo que nos mueve</span>
+      <h2>Nuestra <em>filosofía</em></h2>
+    </div>
+    <div class="valores__grid">
+      <div class="valor reveal-up"><span class="valor__icon">🥩</span><h3>Calidad sin compromiso</h3><p>Solo trabajamos con los mejores proveedores. Si el corte no cumple el estándar, no sale a la mesa.</p></div>
+      <div class="valor reveal-up" style="animation-delay:.1s"><span class="valor__icon">🔥</span><h3>El fuego primero</h3><p>Nada de hornos eléctricos. Todo pasa por las brasas de mezquite. Así fue siempre y así seguirá.</p></div>
+      <div class="valor reveal-up" style="animation-delay:.2s"><span class="valor__icon">🤝</span><h3>Hospitalidad real</h3><p>Cada mesa es especial. No importa si vienes en pareja o con 20 personas, te tratamos igual.</p></div>
+      <div class="valor reveal-up" style="animation-delay:.3s"><span class="valor__icon">🌿</span><h3>Proveedores locales</h3><p>Apoyamos a productores potosinos y de la región. Frescos, locales y de temporada siempre que es posible.</p></div>
+    </div>
+  </section>
+
+  <section class="cta-reserva">
+    <div class="cta-reserva__bg"><img src="https://images.unsplash.com/photo-1544025162-d76594e8cef1?w=1600&q=80" alt="CTA" /><div class="cta-reserva__overlay"></div></div>
+    <div class="cta-reserva__content reveal-up">
+      <span class="label">¿Listo para vivir la experiencia?</span>
+      <h2>Reserva tu mesa</h2>
+      <p>Lunes a jueves 1pm–11pm · Viernes y sábado 1pm–1am · Domingo 1pm–9pm</p>
+      <div class="cta-reserva__btns">
+        <a href="reservaciones.html" class="btn btn--fire">Reservar ahora</a>
+        <a href="tel:4440000000" class="btn btn--ghost">📞 444 000 0000</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__brand"><span class="footer__logo">🔥 BRASERO</span><p>Steakhouse & Parrilla</p><p>San Luis Potosí, México</p></div>
+      <div class="footer__links"><h4>Navegación</h4><a href="index.html">Inicio</a><a href="menu.html">Menú</a><a href="galeria.html">Galería</a><a href="nosotros.html">Nosotros</a><a href="reservaciones.html">Reservaciones</a><a href="contacto.html">Contacto</a></div>
+      <div class="footer__contact"><h4>Encuéntranos</h4><p>Av. Venustiano Carranza 1234</p><p>San Luis Potosí, S.L.P.</p><a href="tel:4440000000">444 000 0000</a><a href="mailto:hola@brasero.mx">hola@brasero.mx</a></div>
+    </div>
+    <div class="footer__bottom"><p>© 2025 Brasero Steakhouse · Todos los derechos reservados</p><p>Diseñado por <strong>Atlas Web</strong></p></div>
+  </footer>
+
+  <script src="js/global.js"></script>
+  <script src="js/nosotros.js"></script>
+</body>
+</html>

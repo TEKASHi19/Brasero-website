@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Menú · Brasero Steakhouse</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/menu.css">
+</head>
+<body>
+  <div class="grain"></div>
+
+  <nav class="nav" id="nav">
+    <a href="index.html" class="nav__logo"><span class="nav__logo-icon">🔥</span><span class="nav__logo-text">BRASERO</span></a>
+    <button class="nav__burger" id="navBurger"><span></span><span></span><span></span></button>
+    <ul class="nav__links" id="navLinks">
+      <li><a href="index.html" class="nav__link">Inicio</a></li>
+      <li><a href="menu.html" class="nav__link active">Menú</a></li>
+      <li><a href="galeria.html" class="nav__link">Galería</a></li>
+      <li><a href="nosotros.html" class="nav__link">Nosotros</a></li>
+      <li><a href="contacto.html" class="nav__link">Contacto</a></li>
+      <li><a href="reservaciones.html" class="nav__link nav__link--cta">Reservar Mesa</a></li>
+    </ul>
+  </nav>
+
+  <section class="page-hero">
+    <div class="page-hero__bg">
+      <img src="https://images.unsplash.com/photo-1558030006-450675393462?w=1600&q=80" alt="Menú Brasero" />
+      <div class="page-hero__overlay"></div>
+    </div>
+    <div class="page-hero__content">
+      <span class="label reveal-up">Nuestra carta</span>
+      <h1 class="reveal-up" style="animation-delay:.1s">El <em>Menú</em></h1>
+    </div>
+  </section>
+
+  <!-- Filtros de categoría -->
+  <section class="menu-section">
+    <div class="menu-filters reveal-up">
+      <button class="menu-filter active" data-cat="todos">Todo</button>
+      <button class="menu-filter" data-cat="cortes">Cortes</button>
+      <button class="menu-filter" data-cat="entradas">Entradas</button>
+      <button class="menu-filter" data-cat="acompanantes">Acompañantes</button>
+      <button class="menu-filter" data-cat="postres">Postres</button>
+      <button class="menu-filter" data-cat="bebidas">Bebidas</button>
+    </div>
+
+    <div class="menu-grid" id="menuGrid">
+
+      <!-- CORTES -->
+      <div class="menu-item reveal-up" data-cat="cortes">
+        <div class="menu-item__img"><img src="https://images.unsplash.com/photo-1558030006-450675393462?w=500&q=80" alt="Ribeye" /></div>
+        <div class="menu-item__body">
+          <div class="menu-item__top">
+            <h3>Ribeye 400g</h3>
+            <span class="menu-item__price">$680</span>
+          </div>
+          <p>Corte con hueso, maduración 28 días. Término al gusto.</p>
+          <div class="menu-item__tags"><span>★ Chef's Pick</span><span>Mezquite</span></div>
+        </div>
+      </div>
+
+      <div class="menu-item reveal-up" data-cat="cortes" style="animation-delay:.1s">
+        <div class="menu-item__img"><img src="https://plus.unsplash.com/premium_photo-1723478557023-1f739ec06671?q=80&w=836&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Tomahawk" /></div>
+        <div class="menu-item__body">
+          <div class="menu-item__top">
+            <h3>Tomahawk 900g</h3>
+            <span class="menu-item__price">$1,450</span>
+          </div>
+          <p>El rey de la parrilla. Ideal para compartir. Hueso largo, jugoso.</p>
+          <div class="menu-item__tags"><span>Para 2</span><span>Espectacular</span></div>
+        </div>
+      </div>
+
+      <div class="menu-item reveal-up" data-cat="cortes" style="animation-delay:.2s">
+        <div class="menu-item__img"><img src="https://images.unsplash.com/photo-1432139555190-58524dae6a55?w=500&q=80" alt="New York" /></div>
+        <div class="menu-item__body">
+          <div class="menu-item__top">
+            <h3>New York Strip 300g</h3>
+            <span class="menu-item__price">$580</span>
+          </div>
+          <p>Corte magro y firme. Sabor limpio y textura perfecta.</p>
+          <div class="menu-item__tags"><span>Clásico</span></div>
+        </div>
+      </div>
+
+      <div class="menu-item reveal-up" data-cat="cortes" style="animation-delay:.1s">
+        <div class="menu-item__img"><img src="https://images.unsplash.com/photo-1683315446874-e6a629087ef8?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="T-Bone" /></div>
+        <div class="menu-item__body">
+          <div class="menu-item__top">
+            <h3>T-Bone 500g</h3>
+            <span class="menu-item__price">$750</span>
+          </div>
+          <p>Lo mejor de dos mundos: New York y Filete en un solo corte.</p>
+          <div class="menu-item__tags"><span>2 en 1</span><span>Premium</span></div>
+        </div>
+      </div>
+
+      <div class="menu-item reveal-up" data-cat="cortes" style="animation-delay:.2s">
+        <div class="menu-item__img"><img src="https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?w=500&q=80" alt="Filete" /></div>
+        <div class="menu-item__body">
+          <div class="menu-item__top">
+            <h3>Filete Mignon 250g</h3>
+            <span class="menu-item__price">$620</span>
+          </div>
+          <p>El más tierno. Envuelto en tocino, con reducción de vino tinto.</p>
+          <div class="menu-item__tags"><span>Tierno</span><span>Elegante</span></div>
+        </div>
+      </div>
+
+      <!-- ENTRADAS -->
+      <div class="menu-item reveal-up" data-cat="entradas">
+        <div class="menu-item__img"><img src="https://images.unsplash.com/photo-1541014741259-de529411b96a?w=500&q=80" alt="Carpaccio" /></div>
+        <div class="menu-item__body">
+          <div class="menu-item__top">
+            <h3>Carpaccio de Res</h3>
+            <span class="menu-item__price">$220</span>
+          </div>
+          <p>Res premium en láminas finas, alcaparras, parmesano y aceite de oliva.</p>
+          <div class="menu-item__tags"><span>Frío</span></div>
+        </div>
+      </div>
+
+      <div class="menu-item reveal-up" data-cat="entradas" style="animation-delay:.1s">
+        <div class="menu-item__img"><img src="https://images.unsplash.com/photo-1571091718767-18b5b1457add?w=500&q=80" alt="Costillas BBQ" /></div>
+        <div class="menu-item__body">
+          <div class="menu-item__top">
+            <h3>Costillas BBQ</h3>
+            <span class="menu-item__price">$320</span>
+          </div>
+          <p>Rack de costillas al horno 8 horas, glaseadas con salsa BBQ casera.</p>
+          <div class="menu-item__tags"><span>Para compartir</span></div>
+        </div>
+      </div>
+
+      <div class="menu-item reveal-up" data-cat="entradas" style="animation-delay:.2s">
+        <div class="menu-item__img"><img src="https://images.unsplash.com/photo-1506354666786-959d6d497f1a?w=500&q=80" alt="Sopa" /></div>
+        <div class="menu-item__body">
+          <div class="menu-item__top">
+            <h3>Sopa de Cebolla</h3>
+            <span class="menu-item__price">$145</span>
+          </div>
+          <p>Cebolla caramelizada, caldo de res artesanal, costra de gruyère.</p>
+          <div class="menu-item__tags"><span>Caliente</span><span>Clásico</span></div>
+        </div>
+      </div>
+
+      <!-- ACOMPAÑANTES -->
+      <div class="menu-item reveal-up" data-cat="acompanantes">
+        <div class="menu-item__img"><img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500&q=80" alt="Papas" /></div>
+        <div class="menu-item__body">
+          <div class="menu-item__top">
+            <h3>Papas Brasero</h3>
+            <span class="menu-item__price">$95</span>
+          </div>
+          <p>Papas rústicas al horno con ajo, romero y mantequilla.</p>
+          <div class="menu-item__tags"><span>Vegetariano</span></div>
+        </div>
+      </div>
+
+      <div class="menu-item reveal-up" data-cat="acompanantes" style="animation-delay:.1s">
+        <div class="menu-item__img"><img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=500&q=80" alt="Ensalada" /></div>
+        <div class="menu-item__body">
+          <div class="menu-item__top">
+            <h3>Ensalada de la Casa</h3>
+            <span class="menu-item__price">$110</span>
+          </div>
+          <p>Mixta con aderezo de mostaza Dijon, nuez y arándanos.</p>
+          <div class="menu-item__tags"><span>Fresco</span></div>
+        </div>
+      </div>
+
+      <div class="menu-item reveal-up" data-cat="acompanantes" style="animation-delay:.2s">
+        <div class="menu-item__img"><img src="https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=500&q=80" alt="Mac" /></div>
+        <div class="menu-item__body">
+          <div class="menu-item__top">
+            <h3>Mac & Cheese Gratinado</h3>
+            <span class="menu-item__price">$120</span>
+          </div>
+          <p>Pasta en salsa béchamel con queso manchego y gruyère.</p>
+          <div class="menu-item__tags"><span>Comfort</span></div>
+        </div>
+      </div>
+
+      <!-- POSTRES -->
+      <div class="menu-item reveal-up" data-cat="postres">
+        <div class="menu-item__img"><img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?w=500&q=80" alt="Volcán" /></div>
+        <div class="menu-item__body">
+          <div class="menu-item__top">
+            <h3>Volcán de Chocolate</h3>
+            <span class="menu-item__price">$145</span>
+          </div>
+          <p>Pastel tibio con centro fundido, helado de vainilla artesanal.</p>
+          <div class="menu-item__tags"><span>Popular</span></div>
+        </div>
+      </div>
+
+      <div class="menu-item reveal-up" data-cat="postres" style="animation-delay:.1s">
+        <div class="menu-item__img"><img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?w=500&q=80" alt="Cheesecake" /></div>
+        <div class="menu-item__body">
+          <div class="menu-item__top">
+            <h3>Cheesecake de Frambuesa</h3>
+            <span class="menu-item__price">$130</span>
+          </div>
+          <p>Base de galleta, relleno cremoso, coulis de frambuesa fresca.</p>
+          <div class="menu-item__tags"><span>Frío</span></div>
+        </div>
+      </div>
+
+      <!-- BEBIDAS -->
+      <div class="menu-item reveal-up" data-cat="bebidas">
+        <div class="menu-item__img"><img src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=500&q=80" alt="Vino" /></div>
+        <div class="menu-item__body">
+          <div class="menu-item__top">
+            <h3>Vinos de la Cava</h3>
+            <span class="menu-item__price">$85 – $320</span>
+          </div>
+          <p>Selección de vinos nacionales e importados. Copa o botella.</p>
+          <div class="menu-item__tags"><span>Copa</span><span>Botella</span></div>
+        </div>
+      </div>
+
+      <div class="menu-item reveal-up" data-cat="bebidas" style="animation-delay:.1s">
+        <div class="menu-item__img"><img src="https://images.unsplash.com/photo-1551538827-9c037cb4f32a?w=500&q=80" alt="Cocteles" /></div>
+        <div class="menu-item__body">
+          <div class="menu-item__top">
+            <h3>Cócteles Brasero</h3>
+            <span class="menu-item__price">$145</span>
+          </div>
+          <p>Old Fashioned, Negroni, Whiskey Sour y creaciones del bar.</p>
+          <div class="menu-item__tags"><span>Artesanal</span></div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="cta-reserva">
+    <div class="cta-reserva__bg">
+      <img src="https://images.unsplash.com/photo-1544025162-d76594e8cef1?w=1600&q=80" alt="Reserva" />
+      <div class="cta-reserva__overlay"></div>
+    </div>
+    <div class="cta-reserva__content reveal-up">
+      <span class="label">¿Listo para vivir la experiencia?</span>
+      <h2>Reserva tu mesa</h2>
+      <p>Lunes a jueves 1pm–11pm · Viernes y sábado 1pm–1am · Domingo 1pm–9pm</p>
+      <div class="cta-reserva__btns">
+        <a href="reservaciones.html" class="btn btn--fire">Reservar ahora</a>
+        <a href="tel:4440000000" class="btn btn--ghost">📞 444 000 0000</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__brand">
+        <span class="footer__logo">🔥 BRASERO</span>
+        <p>Steakhouse & Parrilla</p>
+        <p>San Luis Potosí, México</p>
+      </div>
+      <div class="footer__links">
+        <h4>Navegación</h4>
+        <a href="index.html">Inicio</a>
+        <a href="menu.html">Menú</a>
+        <a href="galeria.html">Galería</a>
+        <a href="nosotros.html">Nosotros</a>
+        <a href="reservaciones.html">Reservaciones</a>
+        <a href="contacto.html">Contacto</a>
+      </div>
+      <div class="footer__contact">
+        <h4>Encuéntranos</h4>
+        <p>Av. Venustiano Carranza 1234</p>
+        <p>San Luis Potosí, S.L.P.</p>
+        <a href="tel:4440000000">444 000 0000</a>
+        <a href="mailto:hola@brasero.mx">hola@brasero.mx</a>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>© 2025 Brasero Steakhouse · Todos los derechos reservados</p>
+      <p>Diseñado por <strong>Atlas Web</strong></p>
+    </div>
+  </footer>
+
+  <script src="js/global.js"></script>
+  <script src="js/menu.js"></script>
+</body>
+</html>

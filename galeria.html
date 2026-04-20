@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Galería · Brasero Steakhouse</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/galeria.css">
+</head>
+<body>
+  <div class="grain"></div>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox__close" id="lightboxClose">×</button>
+    <button class="lightbox__prev" id="lightboxPrev">‹</button>
+    <button class="lightbox__next" id="lightboxNext">›</button>
+    <img src="" alt="" id="lightboxImg" />
+  </div>
+
+  <nav class="nav" id="nav">
+    <a href="index.html" class="nav__logo"><span class="nav__logo-icon">🔥</span><span class="nav__logo-text">BRASERO</span></a>
+    <button class="nav__burger" id="navBurger"><span></span><span></span><span></span></button>
+    <ul class="nav__links" id="navLinks">
+      <li><a href="index.html" class="nav__link">Inicio</a></li>
+      <li><a href="menu.html" class="nav__link">Menú</a></li>
+      <li><a href="galeria.html" class="nav__link active">Galería</a></li>
+      <li><a href="nosotros.html" class="nav__link">Nosotros</a></li>
+      <li><a href="contacto.html" class="nav__link">Contacto</a></li>
+      <li><a href="reservaciones.html" class="nav__link nav__link--cta">Reservar Mesa</a></li>
+    </ul>
+  </nav>
+
+  <section class="page-hero">
+    <div class="page-hero__bg">
+      <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1600&q=80" alt="Galería" />
+      <div class="page-hero__overlay"></div>
+    </div>
+    <div class="page-hero__content">
+      <span class="label reveal-up">En imágenes</span>
+      <h1 class="reveal-up" style="animation-delay:.1s">Nuestra <em>Galería</em></h1>
+    </div>
+  </section>
+
+  <section class="gallery-section">
+    <div class="gallery-filters reveal-up">
+      <button class="gal-filter active" data-filter="todos">Todo</button>
+      <button class="gal-filter" data-filter="cortes">Cortes</button>
+      <button class="gal-filter" data-filter="ambiente">Ambiente</button>
+      <button class="gal-filter" data-filter="bebidas">Bebidas</button>
+    </div>
+
+    <div class="gallery-grid" id="galleryGrid">
+      <div class="gal-item reveal-up" data-cat="cortes"><img src="https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?w=800&q=80" alt="Corte 1" /></div>
+      <div class="gal-item reveal-up" data-cat="ambiente" style="animation-delay:.1s"><img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800&q=80" alt="Ambiente 1" /></div>
+      <div class="gal-item reveal-up" data-cat="cortes" style="animation-delay:.2s"><img src="https://plus.unsplash.com/premium_photo-1723478557023-1f739ec06671?q=80&w=836&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Corte 2" /></div>
+      <div class="gal-item reveal-up" data-cat="bebidas" style="animation-delay:.1s"><img src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=800&q=80" alt="Vinos" /></div>
+      <div class="gal-item reveal-up" data-cat="ambiente" style="animation-delay:.2s"><img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&q=80" alt="Barra" /></div>
+      <div class="gal-item reveal-up" data-cat="cortes" style="animation-delay:.3s"><img src="https://plus.unsplash.com/premium_photo-1668616815661-0ee293ce2d49?q=80&w=387&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Tomahawk" /></div>
+      <div class="gal-item reveal-up" data-cat="ambiente" style="animation-delay:.1s"><img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=800&q=80" alt="Mesa" /></div>
+      <div class="gal-item reveal-up" data-cat="cortes" style="animation-delay:.2s"><img src="https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?w=800&q=80" alt="Filete" /></div>
+      <div class="gal-item reveal-up" data-cat="bebidas" style="animation-delay:.3s"><img src="https://images.unsplash.com/photo-1551538827-9c037cb4f32a?w=800&q=80" alt="Cocteles" /></div>
+      <div class="gal-item reveal-up" data-cat="ambiente" style="animation-delay:.1s"><img src="https://images.unsplash.com/photo-1428515613728-6b4607e44363?w=800&q=80" alt="Parrilla" /></div>
+      <div class="gal-item reveal-up" data-cat="cortes" style="animation-delay:.2s"><img src="https://images.unsplash.com/photo-1432139555190-58524dae6a55?w=800&q=80" alt="New York" /></div>
+      <div class="gal-item reveal-up" data-cat="ambiente" style="animation-delay:.3s"><img src="https://images.unsplash.com/photo-1466978913421-dad2ebd01d17?w=800&q=80" alt="Restaurante" /></div>
+    </div>
+  </section>
+
+  <section class="cta-reserva">
+    <div class="cta-reserva__bg"><img src="https://images.unsplash.com/photo-1544025162-d76594e8cef1?w=1600&q=80" alt="CTA" /><div class="cta-reserva__overlay"></div></div>
+    <div class="cta-reserva__content reveal-up">
+      <span class="label">¿Listo para vivir la experiencia?</span>
+      <h2>Reserva tu mesa</h2>
+      <p>Lunes a jueves 1pm–11pm · Viernes y sábado 1pm–1am · Domingo 1pm–9pm</p>
+      <div class="cta-reserva__btns">
+        <a href="reservaciones.html" class="btn btn--fire">Reservar ahora</a>
+        <a href="tel:4440000000" class="btn btn--ghost">📞 444 000 0000</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__brand"><span class="footer__logo">🔥 BRASERO</span><p>Steakhouse & Parrilla</p><p>San Luis Potosí, México</p></div>
+      <div class="footer__links"><h4>Navegación</h4><a href="index.html">Inicio</a><a href="menu.html">Menú</a><a href="galeria.html">Galería</a><a href="nosotros.html">Nosotros</a><a href="reservaciones.html">Reservaciones</a><a href="contacto.html">Contacto</a></div>
+      <div class="footer__contact"><h4>Encuéntranos</h4><p>Av. Venustiano Carranza 1234</p><p>San Luis Potosí, S.L.P.</p><a href="tel:4440000000">444 000 0000</a><a href="mailto:hola@brasero.mx">hola@brasero.mx</a></div>
+    </div>
+    <div class="footer__bottom"><p>© 2025 Brasero Steakhouse · Todos los derechos reservados</p><p>Diseñado por <strong>Atlas Web</strong></p></div>
+  </footer>
+
+  <script src="js/global.js"></script>
+  <script src="js/galeria.js"></script>
+</body>
+</html>

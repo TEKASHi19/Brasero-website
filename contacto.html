@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contacto · Brasero Steakhouse</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/contacto.css">
+</head>
+<body>
+  <div class="grain"></div>
+  <nav class="nav" id="nav">
+    <a href="index.html" class="nav__logo"><span class="nav__logo-icon">🔥</span><span class="nav__logo-text">BRASERO</span></a>
+    <button class="nav__burger" id="navBurger"><span></span><span></span><span></span></button>
+    <ul class="nav__links" id="navLinks">
+      <li><a href="index.html" class="nav__link">Inicio</a></li>
+      <li><a href="menu.html" class="nav__link">Menú</a></li>
+      <li><a href="galeria.html" class="nav__link">Galería</a></li>
+      <li><a href="nosotros.html" class="nav__link">Nosotros</a></li>
+      <li><a href="contacto.html" class="nav__link active">Contacto</a></li>
+      <li><a href="reservaciones.html" class="nav__link nav__link--cta">Reservar Mesa</a></li>
+    </ul>
+  </nav>
+
+  <section class="page-hero page-hero--short">
+    <div class="page-hero__bg">
+      <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=1600&q=80" alt="Contacto" />
+      <div class="page-hero__overlay"></div>
+    </div>
+    <div class="page-hero__content">
+      <span class="label reveal-up">Hablemos</span>
+      <h1 class="reveal-up" style="animation-delay:.1s"><em>Contacto</em></h1>
+    </div>
+  </section>
+
+  <section class="contacto-section">
+    <div class="contacto-section__inner">
+
+      <div class="contacto-info reveal-up">
+        <h2>Visítanos o <em>escríbenos</em></h2>
+        <p>Estamos en el corazón de San Luis Potosí. También puedes contactarnos por cualquiera de estos medios.</p>
+
+        <div class="contacto-items">
+          <div class="contacto-item">
+            <span class="contacto-item__icon">📍</span>
+            <div>
+              <strong>Dirección</strong>
+              <p>Av. Venustiano Carranza 1234<br/>Col. Centro, San Luis Potosí</p>
+            </div>
+          </div>
+          <div class="contacto-item">
+            <span class="contacto-item__icon">📞</span>
+            <div>
+              <strong>Teléfono</strong>
+              <a href="tel:4440000000">444 000 0000</a>
+            </div>
+          </div>
+          <div class="contacto-item">
+            <span class="contacto-item__icon">✉️</span>
+            <div>
+              <strong>Email</strong>
+              <a href="mailto:hola@brasero.mx">hola@brasero.mx</a>
+            </div>
+          </div>
+          <div class="contacto-item">
+            <span class="contacto-item__icon">🕐</span>
+            <div>
+              <strong>Horarios</strong>
+              <p>Lun–Jue: 1pm – 11pm<br/>Vie–Sáb: 1pm – 1am<br/>Dom: 1pm – 9pm</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Mapa -->
+        <div class="contacto-map">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d120504!2d-101.009!3d22.149!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x842aaa996b279f6d%3A0x97e6ecc3b049427d!2sSan%20Luis%20Potos%C3%AD!5e0!3m2!1ses!2smx!4v1680000000000"
+            allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Ubicación Brasero">
+          </iframe>
+        </div>
+      </div>
+
+      <form class="contacto-form reveal-up" id="contactoForm" style="animation-delay:.2s" action="https://formspree.io/f/yourformid" method="POST">
+        <h3>Envíanos un mensaje</h3>
+
+        <div class="form-group">
+          <label for="nombre">Nombre</label>
+          <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required />
+        </div>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="tu@email.com" required />
+        </div>
+        <div class="form-group">
+          <label for="asunto">Asunto</label>
+          <select id="asunto" name="asunto">
+            <option value="">Seleccionar</option>
+            <option>Reservación para evento privado</option>
+            <option>Información de menú</option>
+            <option>Cava y maridaje</option>
+            <option>Alianzas y colaboraciones</option>
+            <option>Otro</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="mensaje">Mensaje</label>
+          <textarea id="mensaje" name="mensaje" placeholder="¿En qué podemos ayudarte?" rows="5" required></textarea>
+        </div>
+        <button type="submit" class="btn btn--fire btn--full">Enviar mensaje</button>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__brand"><span class="footer__logo">🔥 BRASERO</span><p>Steakhouse & Parrilla</p><p>San Luis Potosí, México</p></div>
+      <div class="footer__links"><h4>Navegación</h4><a href="index.html">Inicio</a><a href="menu.html">Menú</a><a href="galeria.html">Galería</a><a href="nosotros.html">Nosotros</a><a href="reservaciones.html">Reservaciones</a><a href="contacto.html">Contacto</a></div>
+      <div class="footer__contact"><h4>Encuéntranos</h4><p>Av. Venustiano Carranza 1234</p><p>San Luis Potosí, S.L.P.</p><a href="tel:4440000000">444 000 0000</a><a href="mailto:hola@brasero.mx">hola@brasero.mx</a></div>
+    </div>
+    <div class="footer__bottom"><p>© 2025 Brasero Steakhouse · Todos los derechos reservados</p><p>Diseñado por <strong>Atlas Web</strong></p></div>
+  </footer>
+  <script src="js/global.js"></script>
+  <script src="js/contacto.js"></script>
+</body>
+</html>

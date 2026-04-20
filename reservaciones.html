@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reservaciones · Brasero Steakhouse</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/reservaciones.css">
+</head>
+<body>
+  <div class="grain"></div>
+  <nav class="nav" id="nav">
+    <a href="index.html" class="nav__logo"><span class="nav__logo-icon">🔥</span><span class="nav__logo-text">BRASERO</span></a>
+    <button class="nav__burger" id="navBurger"><span></span><span></span><span></span></button>
+    <ul class="nav__links" id="navLinks">
+      <li><a href="index.html" class="nav__link">Inicio</a></li>
+      <li><a href="menu.html" class="nav__link">Menú</a></li>
+      <li><a href="galeria.html" class="nav__link">Galería</a></li>
+      <li><a href="nosotros.html" class="nav__link">Nosotros</a></li>
+      <li><a href="contacto.html" class="nav__link">Contacto</a></li>
+      <li><a href="reservaciones.html" class="nav__link active nav__link--cta">Reservar Mesa</a></li>
+    </ul>
+  </nav>
+
+  <section class="page-hero page-hero--short">
+    <div class="page-hero__bg">
+      <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=1600&q=80" alt="Reservaciones" />
+      <div class="page-hero__overlay"></div>
+    </div>
+    <div class="page-hero__content">
+      <span class="label reveal-up">Asegura tu lugar</span>
+      <h1 class="reveal-up" style="animation-delay:.1s">Reserva tu <em>Mesa</em></h1>
+    </div>
+  </section>
+
+  <section class="reserva-section">
+    <div class="reserva-section__inner">
+      <div class="reserva-info reveal-up">
+        <h2>Antes de <em>reservar</em></h2>
+        <p>Te recomendamos reservar con al menos 24 horas de anticipación, especialmente para viernes y sábados.</p>
+        <div class="reserva-info__horarios">
+          <h4>Horarios</h4>
+          <div class="horario-item"><span>Lunes – Jueves</span><span>1:00 pm – 11:00 pm</span></div>
+          <div class="horario-item"><span>Viernes – Sábado</span><span>1:00 pm – 1:00 am</span></div>
+          <div class="horario-item"><span>Domingo</span><span>1:00 pm – 9:00 pm</span></div>
+        </div>
+        <div class="reserva-info__politicas">
+          <h4>Políticas</h4>
+          <ul>
+            <li>Reservaciones para grupos de 6+ personas, llamar directamente</li>
+            <li>Cancelación con 4 horas de anticipación</li>
+            <li>Espera de mesa: máximo 15 minutos</li>
+            <li>Privados disponibles para eventos especiales</li>
+          </ul>
+        </div>
+        <a href="tel:4440000000" class="btn btn--fire" style="margin-top:1.5rem; width:100%; justify-content:center;">
+          📞 Llamar directamente
+        </a>
+      </div>
+
+      <form class="reserva-form reveal-up" id="reservaForm" style="animation-delay:.2s" action="https://formspree.io/f/yourformid" method="POST">
+        <h3>Hacer reservación</h3>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="nombre">Nombre completo</label>
+            <input type="text" id="nombre" name="nombre" placeholder="Juan García" required />
+          </div>
+          <div class="form-group">
+            <label for="telefono">Teléfono / WhatsApp</label>
+            <input type="tel" id="telefono" name="telefono" placeholder="444 000 0000" required />
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="fecha">Fecha</label>
+            <input type="date" id="fecha" name="fecha" required />
+          </div>
+          <div class="form-group">
+            <label for="hora">Hora</label>
+            <select id="hora" name="hora" required>
+              <option value="">Seleccionar</option>
+              <option>1:00 pm</option><option>1:30 pm</option>
+              <option>2:00 pm</option><option>2:30 pm</option>
+              <option>3:00 pm</option><option>4:00 pm</option>
+              <option>5:00 pm</option><option>6:00 pm</option>
+              <option>7:00 pm</option><option>8:00 pm</option>
+              <option>9:00 pm</option><option>10:00 pm</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="personas">Número de personas</label>
+            <select id="personas" name="personas" required>
+              <option value="">Seleccionar</option>
+              <option>1 persona</option><option>2 personas</option>
+              <option>3 personas</option><option>4 personas</option>
+              <option>5 personas</option><option>6+ personas (llamar)</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="ocasion">Ocasión especial</label>
+            <select id="ocasion" name="ocasion">
+              <option value="">Sin ocasión especial</option>
+              <option>Cumpleaños</option>
+              <option>Aniversario</option>
+              <option>Cena de negocios</option>
+              <option>Despedida de soltero/a</option>
+              <option>Otra</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="notas">Notas adicionales</label>
+          <textarea id="notas" name="notas" placeholder="Alergias, preferencias, mesa especial..." rows="4"></textarea>
+        </div>
+
+        <button type="submit" class="btn btn--fire btn--full">Confirmar reservación</button>
+        <p class="form-note">Recibirás confirmación por WhatsApp en menos de 2 horas.</p>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__brand"><span class="footer__logo">🔥 BRASERO</span><p>Steakhouse & Parrilla</p><p>San Luis Potosí, México</p></div>
+      <div class="footer__links"><h4>Navegación</h4><a href="index.html">Inicio</a><a href="menu.html">Menú</a><a href="galeria.html">Galería</a><a href="nosotros.html">Nosotros</a><a href="reservaciones.html">Reservaciones</a><a href="contacto.html">Contacto</a></div>
+      <div class="footer__contact"><h4>Encuéntranos</h4><p>Av. Venustiano Carranza 1234</p><p>San Luis Potosí, S.L.P.</p><a href="tel:4440000000">444 000 0000</a><a href="mailto:hola@brasero.mx">hola@brasero.mx</a></div>
+    </div>
+    <div class="footer__bottom"><p>© 2025 Brasero Steakhouse · Todos los derechos reservados</p><p>Diseñado por <strong>Atlas Web</strong></p></div>
+  </footer>
+  <script src="js/global.js"></script>
+  <script src="js/reservaciones.js"></script>
+</body>
+</html>

@@ -1,0 +1,18 @@
+/* CONTACTO */
+.contacto-section { padding:5rem clamp(1.5rem,5vw,6rem) 7rem; background:var(--carbon); }
+.contacto-section__inner { display:grid; grid-template-columns:1fr 1.2fr; gap:5rem; align-items:start; }
+.contacto-info h2 { font-family:var(--font-display); font-size:clamp(1.8rem,3vw,2.5rem); font-weight:700; line-height:1.2; margin-bottom:1rem; }
+.contacto-info em { font-style:italic; color:var(--amber); font-weight:400; }
+.contacto-info>p { color:var(--muted); font-size:.9rem; line-height:1.8; margin-bottom:2rem; }
+.contacto-items { display:flex; flex-direction:column; gap:1.5rem; margin-bottom:2rem; }
+.contacto-item { display:flex; gap:1rem; align-items:flex-start; }
+.contacto-item__icon { font-size:1.1rem; flex-shrink:0; margin-top:.1rem; }
+.contacto-item strong { display:block; font-size:.72rem; letter-spacing:.15em; text-transform:uppercase; color:var(--muted); margin-bottom:.3rem; }
+.contacto-item a,.contacto-item p { font-size:.9rem; color:var(--cream); line-height:1.7; transition:color var(--transition); }
+.contacto-item a:hover { color:var(--amber); }
+.contacto-map { overflow:hidden; border:1px solid var(--line); border-radius:3px; }
+.contacto-map iframe { width:100%; height:280px; border:0; display:block; filter:grayscale(30%) brightness(.85); }
+.contacto-form { background:var(--dark); border:1px solid var(--line); padding:2.5rem; }
+.contacto-form h3 { font-family:var(--font-display); font-size:1.6rem; font-weight:700; margin-bottom:2rem; }
+@media(max-width:980px){ .contacto-section__inner{grid-template-columns:1fr; gap:3rem} }
+@media(max-width:560px){ .contacto-form{padding:1.5rem} }
